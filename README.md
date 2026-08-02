@@ -1,4 +1,18 @@
-## Hi there 👋
+# Hi there 👋
+
+## 👩‍💻 Farhana Afrin
+
+🎓 CST Student
+
+💻 Learning Java & Web Development
+
+🌱 Building projects every day
+
+📧 Email: farhanaafrin941@gmail.com
+
+🔗 Facebook: https://facebook.com/yourprofile
+
+📷 Instagram: https://instagram.com/yourprofile
 
 <!--
 **farhanaafrin941-blip/farhanaafrin941-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
